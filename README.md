@@ -1,4 +1,4 @@
-# Fable II PT-BR - Projeto Dio Carvalho (v0.9.1-BETA)
+# Fable II PT-BR - Projeto Dio Carvalho
 
 Tradução completa de Fable II, incluindo todas as DLCs e os Pub Games. 
 
@@ -12,11 +12,19 @@ O jogo está 100% traduzido, mas esta é a **seguda versão pública**.
 ### 🎮 Compatibilidade
 - **Versão:** Fable II: Game of the Year Edition (GOTY).
 - **Plataforma:** Xbox 360 (RGH/JTAG) e Xenia.
+  
+- **Recomp: Fable - Return to Albion** 
 
-### 📦 Instalação
+### 📦 Instalação no Xbox/Xenia
 1. Baixe o `.zip` na aba **Releases**.
 2. Extraia sua ISO para o formato **XEX**.
 3. Substitua a pasta `data` original pelos arquivos do patch.
+
+
+### 📦 Instalação no Recomp Fable - Return to Albion
+Extraia e substitua o book.babel da 0.9.2b em:
+
+...\Fable Return to Albion\assets\Fable2\game\data\language\pt-br\text
 
 ### 🐞 Reporte de Erros
 Se encontrar algo bizarro, me dá um toque no tópico do [:link:](https://www.romhacking.net.br/index.php?topic=3269.0)**Romhacking.net.br** ou abra uma **Issue** aqui.
