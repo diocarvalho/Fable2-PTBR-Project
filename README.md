@@ -11,9 +11,7 @@ O jogo está 100% traduzido, mas esta é a **seguda versão pública**.
 
 ### 🎮 Compatibilidade
 - **Versão:** Fable II: Game of the Year Edition (GOTY).
-- **Plataforma:** Xbox 360 (RGH/JTAG) e Xenia.
-  
-- **Recomp: Fable - Return to Albion** 
+- **Plataformas:** Xbox 360 (RGH/JTAG), No PC, Emulador Xenia e Recomp Fable - Return to Albion.
 
 ### 📦 Instalação no Xbox/Xenia
 1. Baixe o `.zip` na aba **Releases**.
@@ -27,7 +25,7 @@ Extraia e substitua o book.babel da 0.9.2b em:
 ...\Fable Return to Albion\assets\Fable2\game\data\language\pt-br\text
 
 ### 🐞 Reporte de Erros
-Se encontrar algo bizarro, me dá um toque no tópico do [:link:](https://www.romhacking.net.br/index.php?topic=3269.0)**Romhacking.net.br** ou abra uma **Issue** aqui.
+Se encontrar algum problema, abra uma **Issue** aqui.
 
 Mande o print do problema.
 
